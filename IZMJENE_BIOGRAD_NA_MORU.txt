@@ -1,0 +1,12 @@
+Izvještaj o izmjenama
+
+- Stranica je prebačena u dizajn i funkcionalnosti predloška Biograd na Moru.
+- Naziv i tekstovi prilagođeni su na Glamour Mobile Home Biograd na Moru.
+- U tekstovima se ne spominje naziv turističkog kompleksa.
+- Tekstovi su uređeni na HR / EN / DE.
+- Default jezik je engleski.
+- Galerija je grupirana: vanjski prostor, terasa, kuhinja i dnevni boravak, spavaće sobe, kupaonice.
+- Karta koristi koordinate 43.927450, 15.455005.
+- Kontakt e-mail i WhatsApp ostaju isti kao u predlošku.
+- Forma je prilagođena za Biograd na Moru i na mobitelu otvara WhatsApp poruku nakon slanja.
+- Dodan je diskretan CSS photo polish za hero sliku, kategorijske slike i galeriju.

@@ -1,0 +1,8 @@
+Izmjene u verziji Biograd na Moru
+
+- Dodan je live kalendar preko Cloudflare Pages Function i D1 baze.
+- Uklonjena su preostala spominjanja Pakoštana.
+- Naziv lokacije u prikazu je Biograd na Moru.
+- Karta koristi koordinate 43.927450, 15.455005.
+- Default jezik je engleski.
+- WhatsApp i Formspree funkcionalnosti su zadržane.

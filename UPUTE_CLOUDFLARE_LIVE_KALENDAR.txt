@@ -1,0 +1,47 @@
+LIVE KALENDAR – CLOUDFLARE D1 + PAGES FUNCTIONS
+
+Ova verzija stranice ima pripremljen live kalendar.
+
+Naziv lokacije u bazi:
+biograd
+
+Prikaz:
+Biograd na Moru
+
+1) U Cloudflare Dashboardu napravi D1 bazu, npr.:
+glamour_calendar
+
+2) U D1 konzoli pokreni sadržaj datoteke:
+schema.sql
+
+3) U Pages projektu dodaj D1 binding:
+Settings → Functions → D1 database bindings → Add binding
+
+Variable name:
+DB
+
+D1 database:
+glamour_calendar
+
+4) Preporučeno dodaj Environment variable:
+Settings → Environment variables
+
+Variable name:
+ADMIN_PASSWORD
+
+Value:
+Glamour01
+ili druga lozinka koju želiš koristiti.
+
+Ako ne dodaš ADMIN_PASSWORD, backend koristi fallback lozinku Glamour01.
+
+5) Nakon deploya kalendar radi live:
+- posjetitelj učitava zauzete datume iz D1 baze
+- administrator unosi lozinku i označava termin
+- termin se sprema u D1 bazu
+- svi novi posjetitelji vide promjene
+- otvorene stranice automatski osvježavaju kalendar svakih 60 sekundi
+
+Važno:
+Cloudflare mora deployati mapu functions/api/calendar.js.
+Ako radiš GitHub deploy, datoteke moraju biti raspakirane u repozitoriju, ne samo ZIP.
